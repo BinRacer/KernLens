@@ -1931,11 +1931,11 @@ wheels = [
 
 [[package]]
 name = "types-gdb"
-version = "16.3.0.20261116"
+version = "16.3.0.20261122"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d4/e2/83b3ab4ba3bbe64b5a293bb502021910e193cf63f277fc4dce0a461da310/types_gdb-16.3.0.20261116.tar.gz", hash = "sha256:f57abcfa66baf0f0f329c961c6d8e71df3da3417be1445d9e843600417810a6a", size = 26319, upload-time = "2026-11-16T08:43:07.837Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/89/89/3c319db6ecc309e629421f975957e66bc3ea191176baf76a65e5e8488c41/types_gdb-16.3.0.20261122.tar.gz", hash = "sha256:6466b60a3fbef4db62892a096c9cdbad949ba6ec3151d5dd16d385b3e29dbe41", size = 26354, upload-time = "2026-11-22T08:58:05.142Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/db/a6/0fd71545d362891367c7d3ea7e1f797003a2136c6607b9890529a62af6ad/types_gdb-16.3.0.20261116-py3-none-any.whl", hash = "sha256:b1ec19be32c7868b8d141fb81dd544b45db0231e450fb6c66f521a0473fecdee", size = 31606, upload-time = "2026-11-16T08:43:06.968Z" },
+    { url = "https://files.pythonhosted.org/packages/84/0f/e592e1f574bee66988b87e247f520fba296ade9640b01cbd3888ebf77648/types_gdb-16.3.0.20261122-py3-none-any.whl", hash = "sha256:70355b74086a58a275db4284fda280b0e2396956577dcc5a9146fa2bc22ee8e1", size = 31608, upload-time = "2026-11-22T08:58:04.328Z" },
 ]
 
 [[package]]
